@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Minha Sensi FF</title>
+</head>
+<body>
+<h1>Minha Sensi FF</h1>
+<p>Pagamento via Pix</p>
+<a href="pagamento-aprovado.html">Confirmar pagamento</a>
+</body>
+</html>
